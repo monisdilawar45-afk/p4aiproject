@@ -1,0 +1,7 @@
+id,name,batch,quantity,expiry_date,price,min_stock
+1,Panadol,PAN-01,25,2026-11-18,12.0,20
+2,Panadol,PAN-02,100,2027-02-14,12.0,20
+3,Brufen,BRU-11,18,2026-11-11,25.0,25
+4,Flagyl,FLA-15,60,2027-04-15,18.0,15
+5,Vitamin C,VIT-20,30,2026-10-27,15.0,10
+6,Augmentin,AUG-03,10,2027-01-15,65.0,25
